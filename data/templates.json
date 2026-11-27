@@ -1,0 +1,451 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Inter",
+      "displayFontFamily": "Cormorant Garamond"
+    },
+    "Footer": {
+      "logo": "/main logo/footer logo2.webp",
+      "logoAlt": "Meridian Events & Gatherings",
+      "description": "A New York event team planning conferences, brand pop-ups, and private dinners with care and clear timelines.",
+      "quickLinksTitle": "Explore",
+      "quickLinks": [
+        {
+          "id": "home",
+          "label": "Home",
+          "href": "/#hero"
+        },
+        {
+          "id": "about",
+          "label": "About",
+          "href": "/#about"
+        },
+        {
+          "id": "services",
+          "label": "Services",
+          "href": "/#services"
+        },
+        {
+          "id": "why",
+          "label": "Why Us",
+          "href": "/#why-choose-us"
+        }
+      ],
+      "usefulLinksTitle": "More",
+      "usefulLinks": [
+        {
+          "id": "testimonials",
+          "label": "Reviews",
+          "href": "/#testimonials"
+        },
+        {
+          "id": "faq",
+          "label": "FAQ",
+          "href": "/#faq"
+        },
+        {
+          "id": "contact",
+          "label": "Contact",
+          "href": "/#contact"
+        }
+      ],
+      "contactTitle": "New York Office",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "address": "123 Main St, New York, NY, USA",
+      "socialLabel": "Follow Us",
+      "copyright": "© 2026 Meridian Events & Gatherings. All rights reserved. Powered By Lestow"
+    }
+  },
+  "categories": {
+    "EventManagement": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "EventManagementHeader3": {
+              "logo": "/main logo/header logo2.webp",
+              "logoAlt": "Meridian Events & Gatherings",
+              "navLinks": [
+                {
+                  "id": "about",
+                  "label": "About",
+                  "href": "/#about"
+                },
+                {
+                  "id": "services",
+                  "label": "Services",
+                  "href": "/#services"
+                },
+                {
+                  "id": "why-choose-us",
+                  "label": "Why Us",
+                  "href": "/#why-choose-us"
+                },
+                {
+                  "id": "testimonials",
+                  "label": "Reviews",
+                  "href": "/#testimonials"
+                },
+                {
+                  "id": "faq",
+                  "label": "FAQ",
+                  "href": "/#faq"
+                }
+              ],
+              "ctaLabel": "Get in Touch",
+              "ctaHref": "/#contact",
+              "mobileMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "EventManagementHero3": {
+              "badge": "New York • Event Planning & Production",
+              "titleLine1": "Events that bring",
+              "titleHighlight": "people",
+              "titleLine2": "together, done right.",
+              "description": "We plan and run conferences, brand pop-ups, and private dinners in New York—handling the venue, stage, sound, and guest care so you can enjoy the night.",
+              "primaryCtaLabel": "Plan Your Event",
+              "primaryCtaHref": "/#contact",
+              "secondaryCtaLabel": "Our Services",
+              "secondaryCtaHref": "/#services",
+              "stats": [
+                {
+                  "id": "productions",
+                  "value": "410+",
+                  "label": "Events Run"
+                },
+                {
+                  "id": "cities",
+                  "value": "34",
+                  "label": "Cities Covered"
+                },
+                {
+                  "id": "retention",
+                  "value": "97%",
+                  "label": "Repeat Clients"
+                }
+              ],
+              "slides": [
+                {
+                  "id": "summit",
+                  "image": "/hero/architectural-summit.jpg",
+                  "alt": "Main conference stage with audience seating and warm stage lighting",
+                  "tag": "Conference",
+                  "captionTitle": "Northstar Annual Forum",
+                  "captionMeta": "2,400 Guests • Hudson Yards"
+                },
+                {
+                  "id": "rooftop",
+                  "image": "/hero/rooftop-gala.jpg",
+                  "alt": "Evening rooftop dinner tables under warm string lights in New York",
+                  "tag": "Private Dinner",
+                  "captionTitle": "Midtown Founders Dinner",
+                  "captionMeta": "380 Guests • Manhattan Rooftop"
+                },
+                {
+                  "id": "exhibition",
+                  "image": "/hero/immersive-exhibition.jpg",
+                  "alt": "Indoor gallery brand pop-up with warm lighting and guests",
+                  "tag": "Brand Pop-Up",
+                  "captionTitle": "Prism Weekend Showcase",
+                  "captionMeta": "5-Day Pop-Up • SoHo"
+                }
+              ],
+              "prevSlideLabel": "Previous photo",
+              "nextSlideLabel": "Next photo"
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "EventManagementAboutUs3": {
+              "eyebrow": "About Us",
+              "title": "Calm planning from the first sketch to the last guest.",
+              "description": "We started Meridian in New York because too many events look good on paper but feel rushed on the day. We keep things simple: one team handling your schedule, venue setup, sound, and hospitality.",
+              "secondaryDescription": "Whether you are hosting 80 guests for dinner or 3,000 people for a two-day conference, you get direct access to the people actually running your event.",
+              "image": "/about/creative-direction-studio.jpg",
+              "imageAlt": "Event planners reviewing floorplans and fabric samples around a studio table",
+              "badgeValue": "14+ Yrs",
+              "badgeLabel": "Hands-On Experience",
+              "pillars": [
+                {
+                  "id": "spatial",
+                  "title": "Thoughtful Room Flow",
+                  "description": "Clear layouts so check-in, dining, and stage moments never feel crowded."
+                },
+                {
+                  "id": "technical",
+                  "title": "Reliable Sound & Light",
+                  "description": "Tested microphones, clean lighting, and a calm crew backstage."
+                }
+              ],
+              "ctaLabel": "How We Work",
+              "ctaHref": "/#why-choose-us"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "EventManagementServices3": {
+              "eyebrow": "Our Services",
+              "title": "Three ways we help you host.",
+              "description": "Pick a single service or let our team handle your entire event from start to finish.",
+              "prevLabel": "Previous service",
+              "nextLabel": "Next service",
+              "items": [
+                {
+                  "id": "keynote-summits",
+                  "category": "Conferences",
+                  "title": "Company Summits",
+                  "description": "Full stage setup, speaker prep, check-in desks, and livestreaming for multi-session conferences.",
+                  "capacity": "300 – 5,000 Guests",
+                  "image": "/services/keynote-summits.jpg",
+                  "imageAlt": "Conference stage with clean lighting panels and podium",
+                  "ctaLabel": "Ask About This",
+                  "ctaHref": "/#contact"
+                },
+                {
+                  "id": "experiential-popups",
+                  "category": "Launches",
+                  "title": "Brand Pop-Ups",
+                  "description": "Custom-built launch spaces and weekend showcases designed for press previews and walk-in guests.",
+                  "capacity": "150 – 3,000 Daily",
+                  "image": "/services/experiential-popups.jpg",
+                  "imageAlt": "Modern brand pop-up space with warm lighting and guests mingling",
+                  "ctaLabel": "Ask About This",
+                  "ctaHref": "/#contact"
+                },
+                {
+                  "id": "skyline-galas",
+                  "category": "Celebrations",
+                  "title": "Evening Galas & Dinners",
+                  "description": "Seated dinners, charity auctions, and milestone parties with curated menus, florals, and table styling.",
+                  "capacity": "80 – 900 Guests",
+                  "image": "/services/skyline-galas.jpg",
+                  "imageAlt": "Evening gala dining hall with white florals and warm candlelight",
+                  "ctaLabel": "Ask About This",
+                  "ctaHref": "/#contact"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "EventManagementWhyChooseUs3": {
+              "eyebrow": "Why Work With Us",
+              "title": "Less stress for you, a better night for your guests.",
+              "description": "Good events feel natural because all the timing, backups, and vendor check-ins are sorted out weeks before doors open.",
+              "primaryImage": "/why-choose-us/lighting-console.jpg",
+              "primaryImageAlt": "Lighting and sound control desk overlooking a live event stage",
+              "secondaryImage": "/why-choose-us/concierge-lounge.jpg",
+              "secondaryImageAlt": "Warm guest welcome lounge with modern seating and greenery",
+              "highlightValue": "99.8%",
+              "highlightLabel": "On-Schedule Cues",
+              "features": [
+                {
+                  "id": "design-led",
+                  "number": "01",
+                  "title": "Clear 3D Previews",
+                  "description": "You see the exact floorplan and stage look before we book vendors.",
+                  "iconName": "sparkles"
+                },
+                {
+                  "id": "in-house-av",
+                  "number": "02",
+                  "title": "One Crew In-House",
+                  "description": "Planners, lighting, and sound techs work together on one shared schedule.",
+                  "iconName": "sliders"
+                },
+                {
+                  "id": "budget-clarity",
+                  "number": "03",
+                  "title": "Honest Line-Item Costs",
+                  "description": "Real vendor quotes with no hidden markups or surprise add-ons.",
+                  "iconName": "shield"
+                },
+                {
+                  "id": "white-glove",
+                  "number": "04",
+                  "title": "Warm Guest Care",
+                  "description": "Fast check-in, friendly staff, and dedicated help for your VIP speakers.",
+                  "iconName": "clock"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "EventManagementTestimonials3": {
+              "eyebrow": "Client Reviews",
+              "title": "What hosts say after the event.",
+              "description": "Real feedback from founders, brand leads, and producers we have worked with.",
+              "prevLabel": "Previous review",
+              "nextLabel": "Next review",
+              "items": [
+                {
+                  "id": "t1",
+                  "quote": "Meridian turned an empty Brooklyn warehouse into a warm, welcoming space. Every speaker went on right on time, and our team actually got to enjoy the evening.",
+                  "author": "Elena Vance",
+                  "role": "VP of Brand, Kestrel Labs",
+                  "eventType": "Annual Product Summit",
+                  "avatar": "/testimonials/avatar-1.jpg",
+                  "avatarAlt": "Portrait of Elena Vance",
+                  "rating": 5
+                },
+                {
+                  "id": "t2",
+                  "quote": "Having the planner and the sound engineer sitting at the same table from day one saved us weeks of back-and-forth. Everything ran smoothly.",
+                  "author": "Marcus Sterling",
+                  "role": "Partner, Northbridge Ventures",
+                  "eventType": "Founders Dinner",
+                  "avatar": "/testimonials/avatar-2.jpg",
+                  "avatarAlt": "Portrait of Marcus Sterling",
+                  "rating": 5
+                },
+                {
+                  "id": "t4",
+                  "quote": "From soundcheck to backstage hospitality, the artists felt completely looked after. It is rare to find a crew this calm on show day.",
+                  "author": "Julian Sato",
+                  "role": "Producer, Soundline Collective",
+                  "eventType": "Live Showcase",
+                  "avatar": "/testimonials/avatar-4.jpg",
+                  "avatarAlt": "Portrait of Julian Sato",
+                  "rating": 5
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "EventManagementFaq3": {
+              "eyebrow": "Common Questions",
+              "title": "Simple answers before you reach out.",
+              "description": "A quick look at how far ahead to book, how we handle venues, and how pricing works.",
+              "image": "/faq/venue-architecture.jpg",
+              "imageAlt": "Sunlit modern glass event hall set up for a daytime talk",
+              "badgeTitle": "Quick Replies",
+              "badgeSubtitle": "First proposal within 48 hours",
+              "items": [
+                {
+                  "id": "f1",
+                  "question": "How early should we reach out to book?",
+                  "answer": "For large conferences or multi-day pop-ups, 3 to 5 months ahead is ideal. For private dinners or smaller gatherings, we can often pull everything together in 4 to 6 weeks."
+                },
+                {
+                  "id": "f2",
+                  "question": "Can you help us find the right venue?",
+                  "answer": "Yes. We work with lofts, rooftops, galleries, and hotels across New York and other major cities, and we handle all the venue paperwork and permits for you."
+                },
+                {
+                  "id": "f3",
+                  "question": "Can you work alongside our internal marketing team?",
+                  "answer": "Of course. Many clients bring their own creative ideas and ask us to handle the floorplans, vendors, AV, and on-site management."
+                },
+                {
+                  "id": "f4",
+                  "question": "How does your pricing work?",
+                  "answer": "We charge a clear flat planning fee and share actual vendor quotes line by line, so you always know exactly what you are paying for."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "EventManagementContact3": {
+              "eyebrow": "Contact Us",
+              "title": "Tell us what you are planning.",
+              "description": "Share your rough date, guest count, and what you have in mind. We will reply within one business day.",
+              "infoItems": [
+                {
+                  "id": "phone",
+                  "label": "Phone",
+                  "value": "+1 00000 00000",
+                  "href": "tel:+10000000000",
+                  "iconName": "phone"
+                },
+                {
+                  "id": "email",
+                  "label": "Email",
+                  "value": "info@xyz.com",
+                  "href": "mailto:info@xyz.com",
+                  "iconName": "mail"
+                },
+                {
+                  "id": "address",
+                  "label": "Office",
+                  "value": "123 Main St, New York, NY, USA",
+                  "href": "#contact",
+                  "iconName": "mapPin"
+                }
+              ],
+              "hoursLabel": "Office Hours",
+              "hoursValue": "Mon – Fri • 9:00 AM – 6:30 PM EST",
+              "formTitle": "Send a Note",
+              "nameLabel": "Your Name",
+              "namePlaceholder": "Alex Rivera",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "alex@company.com",
+              "eventTypeLabel": "Type of Event",
+              "eventTypeOptions": [
+                "Company Summit / Conference",
+                "Brand Pop-Up / Launch",
+                "Evening Gala / Private Dinner",
+                "Live Showcase",
+                "Team Offsite"
+              ],
+              "messageLabel": "Event Details",
+              "messagePlaceholder": "Share your target date, city, guest count, and any ideas...",
+              "submitLabel": "Send Message",
+              "successTitle": "Message Sent",
+              "successMessage": "Thanks for reaching out—our New York team has your note and will get back to you within 24 hours.",
+              "resetLabel": "Send Another Note"
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "EventManagementHero3"
+        },
+        {
+          "key": "AboutUs",
+          "component": "EventManagementAboutUs3"
+        },
+        {
+          "key": "Services",
+          "component": "EventManagementServices3"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "EventManagementWhyChooseUs3"
+        },
+        {
+          "key": "Testimonials",
+          "component": "EventManagementTestimonials3"
+        },
+        {
+          "key": "Faq",
+          "component": "EventManagementFaq3"
+        },
+        {
+          "key": "Contact",
+          "component": "EventManagementContact3"
+        }
+      ]
+    }
+  }
+}

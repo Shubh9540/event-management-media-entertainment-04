@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Meridian Live — Wix wh-1384 Obsidian, Warm Ivory Cream & Antique Gold */
+  --color-primary: #0f1010;
+  --color-primary-dark: #090a0a;
+  --color-primary-deep: #060606;
+  --color-primary-hover: #222424;
+  --color-primary-soft: #efece4;
+
+  /* Antique Gold Accent */
+  --color-accent: #c5a059;
+  --color-accent-soft: #f6efe0;
+
+  /* Typography Colors */
+  --color-heading: #0f1010;
+  --color-text: #2c2d2d;
+  --color-text-muted: #686660;
+
+  /* Cream & Stone Surfaces */
+  --color-bg-main: #fffbec;
+  --color-bg-soft: #efece4;
+  --color-card: #f6f3ea;
+  --color-border: #dcd6c6;
+  --color-shadow: rgba(15, 16, 16, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  scroll-padding-top: 96px;
+}
+
+body {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow-x: clip;
+  position: relative;
+  color: var(--color-text);
+  background: var(--color-primary);
+  font-family: var(--font-site, system-ui, sans-serif);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.font-display-title {
+  font-family: var(--font-display-site, Georgia, serif);
+}
