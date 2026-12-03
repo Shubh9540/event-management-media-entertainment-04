@@ -56,7 +56,10 @@
       "emailHref": "mailto:info@xyz.com",
       "address": "123 Main St, New York, NY, USA",
       "socialLabel": "Follow Us",
-      "copyright": "© 2026 Meridian Events & Gatherings. All rights reserved. Powered By Lestow"
+      "copyright": "© 2026 Meridian Events & Gatherings. All rights reserved.",
+      "poweredByLabel": "Powered By",
+      "poweredByName": "Lestow",
+      "poweredByHref": "https://lestow.com/"
     }
   },
   "categories": {

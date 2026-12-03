@@ -50,7 +50,15 @@ export function Footer({ data }: FooterProps) {
         </nav>
 
         <p className="text-xs font-light text-[#FFFBEC]/55 pt-6 border-t border-white/10 w-full max-w-2xl">
-          {data.copyright}
+          {data.copyright} {data.poweredByLabel}{' '}
+          <a
+            href={data.poweredByHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#FFFBEC]/80 underline underline-offset-4 decoration-white/25 hover:text-[var(--color-accent)] hover:decoration-[var(--color-accent)] transition-colors"
+          >
+            {data.poweredByName}
+          </a>
         </p>
       </div>
     </footer>

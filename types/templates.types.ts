@@ -20,6 +20,9 @@ export interface FooterData {
   address: string;
   socialLabel: string;
   copyright: string;
+  poweredByLabel: string;
+  poweredByName: string;
+  poweredByHref: string;
 }
 
 export interface EventManagementHeaderData {
